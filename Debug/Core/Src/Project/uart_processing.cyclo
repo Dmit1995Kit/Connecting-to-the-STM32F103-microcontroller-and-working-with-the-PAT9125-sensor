@@ -1,0 +1,6 @@
+../Core/Src/Project/uart_processing.c:36:6:uart_Handler	7
+../Core/Src/Project/uart_processing.c:79:6:uart_transmitAB	4
+../Core/Src/Project/uart_processing.c:93:6:uart_startRecieving_AB	1
+../Core/Src/Project/uart_processing.c:103:6:HAL_UART_TxCpltCallback	2
+../Core/Src/Project/uart_processing.c:115:6:HAL_UARTEx_RxEventCallback	2
+../Core/Src/Project/uart_processing.c:125:6:HAL_UART_ErrorCallback	2

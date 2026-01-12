@@ -1,0 +1,13 @@
+../Core/Src/Project/i2cProc_PAT.c:91:9:PAT9125_ReadReg	40	static
+../Core/Src/Project/i2cProc_PAT.c:97:6:PAT9125_WriteReg	24	static
+../Core/Src/Project/i2cProc_PAT.c:155:6:PAT9125_SetCPI	32	static
+../Core/Src/Project/i2cProc_PAT.c:139:6:PAT9125_Init	8	static
+../Core/Src/Project/i2cProc_PAT.c:210:6:UpdateTotalDistance	32	static
+../Core/Src/Project/i2cProc_PAT.c:101:6:PAT9125_ReadMotion	40	static
+../Core/Src/Project/i2cProc_PAT.c:234:7:convert_to_cm	8	static
+../Core/Src/Project/i2cProc_PAT.c:242:7:calculateBetaRadians	16	static
+../Core/Src/Project/i2cProc_PAT.c:169:6:ProcessMotionData	88	static
+../Core/Src/Project/i2cProc_PAT.c:247:6:EXTI0_IRQHandler	0	static
+../Core/Src/Project/i2cProc_PAT.c:254:10:mtf02_getPat9125_buffer	0	static
+../Core/Src/Project/i2cProc_PAT.c:260:10:mtf02_getGPS_buffer	0	static
+../Core/Src/Project/i2cProc_PAT.c:266:10:mtf02_getPat912_count_test_buffer	0	static
