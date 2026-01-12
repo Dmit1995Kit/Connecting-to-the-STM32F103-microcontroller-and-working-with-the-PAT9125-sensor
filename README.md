@@ -1,4 +1,4 @@
-<h1 align="center">Поключение к микроконтроллеру STM32F103 и работа с датчкиом PAT9125</h1>
+<h1 align="center">Поключение и работа датчика PAT9125 с микроконтроллером STM32F103</h1>
 
 
 <p align="center">
@@ -23,8 +23,8 @@ PAT9125 представляет собой интеллектуальный д�
 
 -Рабочее расстояние: около 1.2мм ± 0.2мм от поверхности.
 
-Запуск системы производится в [Sensor_PAT9125_STM32F030CCT6\Core\Src\Project\proj_main]
+<h3>Запуск системы производится в [Sensor_PAT9125_STM32F030CCT6\Core\Src\Project\proj_main]</h3>
 
-Cсылка на сатью [https://habr.com/ru/articles/935020/]
+<h3>Cсылка на сатью [https://habr.com/ru/articles/935020/]</h3>
 
 </h3>
